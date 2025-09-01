@@ -274,7 +274,7 @@ class NginxDeployApp(QMainWindow):
         domain_box = QGroupBox("Domain Setup")
         domain_layout = QGridLayout()
 
-        domain_layout.addWidget(QLabel("Domain Name:"), 0, 0)
+        domain_layout.addWidget(QLabel("Domain Name without https/www:"), 0, 0)
         self.domain_input = QLineEdit()
         self.domain_input.setPlaceholderText("e.g., example.com (without www)")
         domain_layout.addWidget(self.domain_input, 0, 1)
