@@ -2,7 +2,6 @@
 
 A user-friendly desktop application built with Python and PyQt6 to automate the setup of an Nginx reverse proxy with a free Let's Encrypt SSL certificate on a remote server.
 
-*(Add a screenshot of your application here)*
 
 ## Description
 
